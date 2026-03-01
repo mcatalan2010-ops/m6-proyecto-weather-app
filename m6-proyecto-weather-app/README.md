@@ -1,5 +1,7 @@
 # m6-proyecto-weather-app
-
+Esta es una app para ver el clima de la novena region de chile con vista de 6 ciudades tipicas.
+Puede mostrar el clima y el detalle por ciudad para tres dias. Debido al termino de gratuidad de appweather. Pero con una suscripcion seria capaz de mostrar el clima para una mayor cantidad de dias.
+git
 - La app pasa a ser una SPA con Vue.js
 - La navegacion entre Home y Detalle debe hacerse sin recargar la pagina -> usar Vue Router
 - Incluir al menos una interacción con formularios usando v-model (por ejemplo, buscar un lugar por nombre o cambiar de unidad).
