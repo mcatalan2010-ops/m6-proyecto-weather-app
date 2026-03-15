@@ -22,7 +22,12 @@ a {
   width: 100%;
   min-width: 960px;
   margin: 0 auto;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
 }
+
 .footer .navigation {
   display: flex;
   justify-content: center;

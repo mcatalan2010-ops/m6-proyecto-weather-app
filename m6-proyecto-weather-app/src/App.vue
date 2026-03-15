@@ -3,23 +3,21 @@ import { ref } from 'vue'
 import Footer from './components/Footer.vue';
 import Navbar from './components/Navbar.vue';
 
-const filtro = ref ('')
-
+const filtro = ref('')
 const handleCambioBusqueda = (busqueda) => {
-    filtro.value = busqueda
-   // console.log(busqueda)
+  filtro.value = busqueda
 }
 
 </script>
 
 <template>
-    <Navbar @cambio-busqueda="handleCambioBusqueda" />
-<router-view v-slot="{ Component }">
-  <transition name="fade" mode="out-in">
-    <component :is="Component" :busqueda="filtro" />
-  </transition>
-</router-view>
-<Footer />
+  <Navbar @cambio-busqueda="handleCambioBusqueda" />
+  <router-view v-slot="{ Component }">
+    <transition name="fade" mode="out-in">
+      <component :is="Component" :busqueda="filtro" />
+    </transition>
+  </router-view>
+  <Footer />
 </template>
 
 <style scoped>
@@ -32,6 +30,4 @@ const handleCambioBusqueda = (busqueda) => {
 .fade-leave-to {
   opacity: 0;
 }
-
 </style>
- 

@@ -48,6 +48,7 @@ climas.value = weather.weather
 
 <div class="row row-cols-1 row-cols-md-4 row-cols-lg-6 g-4 justify-content-center" id="lugares">
  <!-- ahora se insertaran dinamicamente los lugares-->  
+  <TransitionGroup name="slide-fade">
   <div class="col" v-for="lugar in climasFiltrados" :key="`${lugar.location.last} - ${lugar.location.lon}`">
           <div class="card h-100 text-center">
             <img :src="lugar.current.condition.icon" class="card-image-top" >
@@ -61,10 +62,31 @@ climas.value = weather.weather
             </div>
           </div>
         </div> 
+        </TransitionGroup>
 </div>
 </main>
   </div>
  
 </template>
 
-<style scoped></style>
+<style scoped>
+.slide-fade-enter-active {
+  transition: all 0.3s ease-out;
+}
+
+.slide-fade-leave-active {
+  transition: all 0.3s cubic-bezier(1, 0.5, 0.8, 1);
+}
+
+.slide-fade-enter-from,
+.slide-fade-leave-to {
+  transform: translateX(20px);
+  opacity: 0;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.5s ease;
+}
+
+</style>
