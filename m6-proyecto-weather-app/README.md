@@ -4,9 +4,13 @@ Puede mostrar el clima y el detalle por ciudad para tres dias. Debido al termino
 Se agrega a la App de Clima un sistema básico de usuarios (registro/login) utilizando Vue, Vue Router,Firebase y Vuex para manejar el estado global de autenticación y las preferencias de cada
 usuario, usando email y password.
 En esta iteración el foco está en autenticación y personalización: que la aplicación “reconozca” a la persona que inicia sesión y muestre parte de la información ajustada a ese usuario.
-- La app pasa a ser una SPA con Vue.js
-- La navegacion entre Home y Detalle debe hacerse sin recargar la pagina -> usar Vue Router
-- Incluir al menos una interacción con formularios usando v-model (por ejemplo, buscar un lugar por nombre o cambiar de unidad).
+
+## Objetivos
+- Implementar pantallas de registro e inicio de sesión en una SPA hecha con Vue.
+- Utilizar Vuex para almacenar el estado de autenticación y los datos básicos del usuario.
+- Proteger secciones de la aplicación mediante rutas que requieren estar logueado.
+- Ajustar parte de la interfaz según el usuario autenticado (preferencias, lugares favoritos, etc.).
+- Mantener el proyecto versionado en Git/GitHub con commits descriptivos.
 
 ## Alcance
 Sobre la base de la SPA en Vue (M6): 
