@@ -1,8 +1,14 @@
-# M7-proyecto-weather-app
-Esta es una app para ver el clima de la novena region de chile con vista de 6 ciudades tipicas.
-Puede mostrar el clima y el detalle por ciudad para tres dias. Debido al termino de gratuidad de appweather. Pero con una suscripcion seria capaz de mostrar el clima para una mayor cantidad de dias.
-Se agrega a la App de Clima un sistema básico de usuarios (registro/login) utilizando Vue, Vue Router,Firebase y Vuex para manejar el estado global de autenticación y las preferencias de cada
-usuario, usando email y password.
+# M8-PROYECTO-WEATHER-APP
+
+##
+
+DESCRIPCION GENERAL
+
+##
+
+Esta es una app para ver el clima en la novena region de Chile con vista de 12 ciudades tipicas.
+Puede mostrar el clima y el detalle por ciudad para tres dias. Se utilizan datos en tiempo real desde WeatherAPI.com.
+La App de Clima un sistema básico de usuarios (registro/login) utilizando Vue, Vue Router, Firebase y Vuex para manejar el estado global de autenticación y las preferencias de cada usuario, usando email y password.
 En esta iteración el foco está en autenticación y personalización: que la aplicación “reconozca” a la persona que inicia sesión y muestre parte de la información ajustada a ese usuario.
 
 ## Objetivos
@@ -12,56 +18,31 @@ En esta iteración el foco está en autenticación y personalización: que la ap
 - Ajustar parte de la interfaz según el usuario autenticado (preferencias, lugares favoritos, etc.).
 - Mantener el proyecto versionado en Git/GitHub con commits descriptivos.
 
-## Alcance
-Sobre la base de la SPA en Vue (M6): 
-- [x] Añadir al menos estas rutas/vistas:
-    [x] /login: formulario de inicio de sesión.
-    [x] /registro (opcional según diseño): formulario de creación de cuenta o alta de usuario simulado.
+## Caracteristicas Principales
+- Informacion climatica de 12 lugares tipicos de la novena region.
+- Datos de visualizacion en tiempo real.
+- Sistema Basico para ingreso y autenticacion de usuarios.
+- Pronostico general para cada lugar visitado para tres dias
+- Estadisticas semanales para cada lugar visitado.
 
-- [x] Definir un flujo de autenticación sencillo:
-    [x] Usuario ingresa credenciales.
-    [x] Si el login es correcto, se guarda la información del usuario en Vuex y la app redirige a Home (o a la última ruta visitada).
-    [x] Si el login falla, se muestra un mensaje de error.
-    [x] Algunas secciones deben ser “solo para usuarios autenticados”
+##
 
-## Requisitos Funcionales Minimos
-- [x] Login:
-    [x] Vista con formulario de login (correo/usuario + contraseña).
-    [x] Validar caso de éxito y de error:
-      [x] Éxito: guarda usuario en Vuex y redirige a Home o sección principal.
-      [x] Error: muestra mensaje claro (“Usuario o contraseña incorrectos”).
-- [x] Estado de usuario:
-    [x] Una vez logueado, la interfaz debe mostrar algún indicio de sesión activa, por ejemplo:
-      [x] Nombre del usuario en el header/navbar.
-      [x] Botón de “Cerrar sesión”.
-    [x] Al cerrar sesión:
-      [x] Se limpia el estado de usuario en Vuex.
-      [x] Se redirige a Login o Home pública.
-- Personalización mínima:
-  [x] Al menos una sección de la app debe depender del usuario conectado. Ejemplos:
-      [x] Lista de lugares favoritos del usuario.
-      [x] Preferencias de clima (unidad °C/°F, tema claro/oscuro, etc.).
-  [x] Esas preferencias/favoritos deben leerse desde Vuex (no “quemadas”).
-- Rutas protegidas:
-  [x] Al menos una ruta (por ejemplo, /favoritos o /perfil) debe requerir que el usuario esté
-logueado:
-    [x] Si no está logueado y entra a esa ruta, se redirige a /login o se muestra un
-mensaje de acceso restringido.
+## INSTALACION
 
-  
+##
 
-## Project Setup
+## Pasos de Instalacion
+
+1.- Clonar desde GitHub.
+Clonar el repositorio:
+git clone https://github.com/mcatalan2010-ops/m6-proyecto-weather-app
+en la terminal ejecutar cd m6-proyecto-weather-app
+
+2.- Instalar dependencias.
+- Si usas npm: npm install
+- Si usas yarn: yarn install
+- Si usas pnpm: pnpm install
+Este comando leerá el archivo package.json y descargará automáticamente Bootstrap, Firebase, Vuex y cualquier otra herramienta necesaria para que el proyecto funcione. 
 
 
 
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
