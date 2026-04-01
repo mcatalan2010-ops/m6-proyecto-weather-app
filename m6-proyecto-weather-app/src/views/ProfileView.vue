@@ -27,8 +27,14 @@ const estadoVerificacion = computed(() => {
       <p :class="user.emailVerified ? 'text-success' : 'text-danger'">{{ estadoVerificacion }}</p>
       <p>Id de Usuario: {{ user.uid }}</p>
     </div>
-
   </main>
 </template>
 
-<style scoped></style>
+<style scoped>
+.container {
+  width: 1000px; /* Ancho fijo */
+  margin: 0 auto; /* Centrado */
+  height: 20px;
+}
+
+</style>

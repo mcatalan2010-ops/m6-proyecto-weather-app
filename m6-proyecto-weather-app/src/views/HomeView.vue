@@ -25,7 +25,13 @@ const lugares = [
     'Los Alamos',
     'Contulmo',
     'Queule',
-    'Loncoche'
+    'Melipeuco',
+    'Pucon',
+    'villarrica',
+    'Collipulli',
+    'Nueva Imperial',
+    'Melipeuco',
+    'Lonquimay',    
 ]
 
 // consumo de la API
@@ -36,10 +42,12 @@ climas.value = weather.weather
 </script>
 
 <template>
-  <div>
+  <div class="home-container">
+  <div class="bg-info text-dark">
 <main class="container my-4">
-    <h1 class="text-center">EL TIEMPO DE LA IX REGION</h1>
+    <h1 class="text-center">EL TIEMPO EN LA IX REGION</h1>
     <h2 class="text-center">PREPARA TU FIN DE SEMANA</h2>
+    <h2 class="text-center">revisa el clima en esta app y no tengas sorpresas</h2>
 <!-- elegir si mostrar la temperatura en C o en F -->
 <div class="form-check form-switch">
   <input class="form-check-input" type="checkbox" role="switch" id="switchCheckChecked" checked v-model="tempSystem">
@@ -66,10 +74,16 @@ climas.value = weather.weather
 </div>
 </main>
   </div>
- 
+ </div>
 </template>
 
 <style scoped>
+.home-container {
+  width: 1300px; /* Ancho fijo */
+  margin: 0 auto; /* Centrado */
+  height: 1120px;
+}
+
 .slide-fade-enter-active {
   transition: all 0.3s ease-out;
 }

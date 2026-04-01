@@ -37,9 +37,11 @@ const clearError = () => {
 </script>
 
 <template>
+ 
   <main class="container my-5">
     <div class="row justify-content-center">
       <div class="col-md-4">
+        <div class="bg-success text white">
         <h1 class="text-center">Login</h1>
         <form class="border rounded-3 shadow p-4" @submit.prevent="handleLogin" :disabled="loading">
           <div class="mb-3">
@@ -63,8 +65,16 @@ const clearError = () => {
           <p class="text-danger small">{{ error }}</p>
         </form>
       </div>
+      </div>
     </div>
   </main>
-</template>
+  </template>
 
-<style scoped></style>
+<style scoped>
+.container {
+  width: 1000px; /* Ancho fijo */
+  margin: 0 auto; /* Centrado */
+  height: 20px;
+}
+
+</style>

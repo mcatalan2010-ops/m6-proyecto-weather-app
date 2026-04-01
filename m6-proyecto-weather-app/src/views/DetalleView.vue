@@ -31,12 +31,12 @@ onMounted(async () => {
         <h1>El tiempo en: {{ clima.location?.name }}</h1>
         <!-- Contenido del lugar se mostrará dinámicamente -->
         <Transition name="slide-fade">
-          <div class="card mb-3" v-if="clima.location">
+          <div class="card mb-3 lugar" v-if="clima.location">
             <div class="row g-0">
               <div class="col-lg-4 d-flex justify-content-center align-items-center">
                 <img :src="clima.current?.condition.icon" class="card-image-top">
               </div>
-              <div class="col-lg-8">
+              <div class="col-lg-8 lugar-2">
                 <div class="card-body">
                   <h2 class="card-title">{{ clima.location?.name }}</h2>
                   <ul class="list-group list-group-flush">
@@ -64,7 +64,7 @@ onMounted(async () => {
         <h3>Pronóstico semanal</h3>
 
         <!-- Card pronóstico -->
-        <div class="card">
+        <div class="card ">
           <ul class="list-group list-group-flush" id="pronosticoSemanal">
             <TransitionGroup name="fade">
               <!-- Pronóstico de la ciudad se mostrará dinámicamente -->
@@ -102,10 +102,12 @@ onMounted(async () => {
       </table>
 
       <!-- Mensaje de resumen -->
-      <div class="border border-info rounded p-4" id="resumen">
+       <div class="resumen">
+      <div class="border border-info  rounded p-4" id="resumen">
         <p>Semana con clima mayormente {{ estadisticas.estadoPredominante }}. La temperatura máxima de la semana fue
           {{ estadisticas.maximaSemanal }}°C, la mínima de
           {{ estadisticas.minimaSemanal }}°C.</p>
+      </div>
       </div>
 
       <table class="table">
@@ -128,6 +130,20 @@ onMounted(async () => {
 </template>
 
 <style scoped>
+.lugar {
+  background-color: blueviolet;
+}
+
+.resumen{
+  background-color:blueviolet;
+}
+
+.container {
+  width: 1000px; /* Ancho fijo */
+  margin: 0 auto; /* Centrado */
+  height: 900px;
+}
+
 .slide-fade-enter-active {
   transition: all 0.3s ease-out;
 }

@@ -1,23 +1,24 @@
 <script setup></script>
 
-<template>
-<footer class="py-3 my-4 footer text-center"> 
-  <ul class="nav border-bottom pb-3 mb-3 navigation"> 
+
+  <template>
+    <div class="app-container" >
+  <footer class="py-3 my-2 footer text-center" style="background-color: lightblue;"> 
+  <ul class="nav flex-column flex-sm-row justify-content-center border-bottom pb-3 mb-3 navigation"> 
     <li class="nav-item navigation__item">
-      <RouterLink :to="{ name: 'Home'}" class="px-2">Inicio</RouterLink>
-    </li> 
+      <RouterLink :to="{ name: 'Home'}" class="nav-link px-4 text-dark">Inicio</RouterLink>
+    </li>
+    <!-- Agrega más <li> aquí y se alinearán solos -->
   </ul>
-  <p class="text-center text-body-secondary">2025 BOOTCAMP FRONT-END</p>
-    </footer>
+  <p class="text-black mb-0">© 2026 BOOTCAMP FRONT-END</p>
+</footer>
+</div>
+
+
 </template>
 
-<style scoped>
-a {
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
 
+<style scoped>
 .footer {
   width: 100%;
   min-width: 960px;
@@ -33,6 +34,7 @@ a {
   justify-content: center;
   align-items: center;
 }
+
 .footer .navigation__item {
   color: #1978f5;
 }
