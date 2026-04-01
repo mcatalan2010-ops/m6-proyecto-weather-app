@@ -44,5 +44,11 @@ en la terminal ejecutar cd m6-proyecto-weather-app
 - Si usas pnpm: pnpm install
 Este comando leerá el archivo package.json y descargará automáticamente Bootstrap, Firebase, Vuex y cualquier otra herramienta necesaria para que el proyecto funcione. 
 
+3.- Visualizar en Laptop
+en la terminal ejecutar el comando:
+- si usas npm: npm run dev
+- si usas yarn: yarn dev
+- si usas pnpm: pnpm dev
+
 
 
